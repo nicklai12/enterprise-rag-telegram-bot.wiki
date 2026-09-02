@@ -7,3 +7,4 @@
 ## 頁面導覽
 
 - [[多Session並行開發建議]] — worktree + branch 紀律，避免平行 session 互相踩踏
+- [[Tracking-Issue使用慣例]] — tracking issue 當索引、細節留在 PR / 證據報告的留言慣例
